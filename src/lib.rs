@@ -1,5 +1,5 @@
 //! SigmaOS-screen-shot — screenshot capture & annotation engine
-//! (Omarchy `omasnap` parity).
+//! (SigmaOS `omasnap` parity).
 //!
 //! Models capture modes (full screen, active window, region), a
 //! post-capture annotation layer (arrows, text, blur boxes, highlight),

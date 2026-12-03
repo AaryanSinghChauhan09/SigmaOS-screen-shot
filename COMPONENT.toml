@@ -3,4 +3,4 @@ name = "SigmaOS-screen-shot"
 tier = 4
 description = "Screenshot tool (area, window, full)"
 contracts = ['screenshot-tool', 'region-selector', 'clipboard-image-copier']
-upstream_inspirations = ['https://github.com/omacom/omasnap']
+upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omasnap']
