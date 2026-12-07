@@ -144,10 +144,8 @@ mod tests {
     #[test]
     fn output_targets() {
         let eng = ScreenshotEngine::new(CaptureMode::FullScreen);
-        let (path, clip) = eng.resolve_output(
-            &OutputTarget::Both { dir: "/tmp".into() },
-            1_704_113_696,
-        );
+        let (path, clip) =
+            eng.resolve_output(&OutputTarget::Both { dir: "/tmp".into() }, 1_704_113_696);
         assert_eq!(path.as_deref(), Some("/tmp/sigmaos-20240101-125456.png"));
         assert!(clip);
         let (p2, c2) = eng.resolve_output(&OutputTarget::Clipboard, 0);
@@ -157,8 +155,18 @@ mod tests {
     #[test]
     fn annotations_attach_to_capture() {
         let mut eng = ScreenshotEngine::new(CaptureMode::ActiveWindow);
-        eng.annotate(Annotation::Arrow { x1: 0, y1: 0, x2: 10, y2: 10 });
-        eng.annotate(Annotation::Blur { x: 5, y: 5, w: 50, h: 50 });
+        eng.annotate(Annotation::Arrow {
+            x1: 0,
+            y1: 0,
+            x2: 10,
+            y2: 10,
+        });
+        eng.annotate(Annotation::Blur {
+            x: 5,
+            y: 5,
+            w: 50,
+            h: 50,
+        });
         let shot = eng.capture(1920, 1080, 0);
         assert_eq!(shot.annotations.len(), 2);
         assert_eq!(shot.width, 1920);
