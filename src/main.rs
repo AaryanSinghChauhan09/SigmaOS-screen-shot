@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-screen-shot CLI — screenshot capture planning + real backend dispatch.
 //!
 //! Commands:

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-screen-shot — screenshot capture & annotation engine
 //! (SigmaOS `omasnap` parity).
 //!
