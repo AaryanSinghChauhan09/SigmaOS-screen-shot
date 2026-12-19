@@ -1,6 +1,6 @@
 ---
 name: sigmaos-screen-shot-maintenance
-description: Maintain SigmaOS-screen-shot (system): Screenshot tool (area, window, full)
+description: "Maintain SigmaOS-screen-shot (system): Screenshot tool (area, window, full)"
 ---
 
 # SigmaOS-screen-shot Maintenance & Parity Skill
