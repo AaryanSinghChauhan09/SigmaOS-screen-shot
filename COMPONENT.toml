@@ -5,5 +5,9 @@ description = "Screenshot tool (area, window, full)"
 contracts = ['screenshot-tool', 'region-selector', 'clipboard-image-copier']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omasnap']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
