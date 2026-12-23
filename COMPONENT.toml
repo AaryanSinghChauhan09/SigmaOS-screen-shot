@@ -5,7 +5,7 @@ description = "Screenshot tool (area, window, full)"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['screenshot-tool', 'region-selector', 'clipboard-image-copier']
-upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omasnap']
+upstream = ["https://github.com/AaryanSinghChauhan09/omasnap"]
 
 [contract]
 provides = []
