@@ -1,7 +1,7 @@
 # SigmaOS-screen-shot
 
 - **Description:** Screenshot tool (area, window, full)
-- **Language:** Rust · **Maturity:** Implemented
+- **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~345 non-empty LOC
 - **Tests:** inline/unit tests detected
 - **Depends on:** `SigmaOS-system`
@@ -11,6 +11,10 @@
 ```
 Usage: sigmaos-screen-shot <command> [args]
 ```
+
+## Test evidence
+
+GitHub Actions CI workflow present (.github/workflows)
 
 ## Quick start
 
@@ -54,4 +58,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — declared dependency
