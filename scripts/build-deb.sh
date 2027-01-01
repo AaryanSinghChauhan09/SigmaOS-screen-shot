@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Screenshot tool (area, window, full)
- Screenshot tool (area, window, full)
+ SigmaOS component: Screenshot tool (area, window, full)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
